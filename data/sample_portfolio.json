@@ -1,0 +1,15 @@
+{
+  "positions": [
+    {"symbol": "AAPL", "shares": 50, "avg_cost": 175.00, "type": "stock"},
+    {"symbol": "GOOGL", "shares": 20, "avg_cost": 140.00, "type": "stock"},
+    {"symbol": "MSFT", "shares": 30, "avg_cost": 380.00, "type": "stock"},
+    {"symbol": "TSLA", "shares": 15, "avg_cost": 250.00, "type": "stock"},
+    {"symbol": "AMZN", "shares": 25, "avg_cost": 180.00, "type": "stock"},
+    {"symbol": "NVDA", "shares": 10, "avg_cost": 450.00, "type": "stock"},
+    {"symbol": "EURUSD=X", "shares": 10000, "avg_cost": 1.08, "type": "fx"},
+    {"symbol": "GBPUSD=X", "shares": 5000, "avg_cost": 1.25, "type": "fx"}
+  ],
+  "cash_balance": 15000.00,
+  "currency": "USD"
+}
+
